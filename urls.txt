@@ -1,0 +1,28 @@
+# URL Health Checker - List of websites to monitor
+# Add one URL per line (http:// or https:// is optional)
+# Lines starting with # are ignored
+
+# Search engines
+google.com
+bing.com
+duckduckgo.com
+
+# Social media
+github.com
+stackoverflow.com
+reddit.com
+
+# Test URLs (these will show different status codes)
+https://httpbin.org/status/200
+https://httpbin.org/status/301
+https://httpbin.org/status/404
+https://httpbin.org/status/500
+https://httpbin.org/status/503
+
+# This one should fail (nonexistent)
+https://this-is-a-test-url-that-does-not-exist-12345.com
+
+# Add your URLs here
+google.com
+your-website.com
+api.service.com
